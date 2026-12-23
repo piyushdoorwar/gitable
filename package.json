@@ -148,12 +148,12 @@
     "lint": "echo \"(no linter configured)\" && exit 0"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/vscode": "^1.96.0",
     "@vscode/vsce": "^4.1.1",
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.3",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
